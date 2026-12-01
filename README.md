@@ -6,6 +6,10 @@ Every tool and service it uses is free.
 
 **Live demo:** https://responsive-ai-chatbot.onrender.com (free hosting, so the first load can take about a minute)
 
+![Upload a document, ask a question, and get an answer with its source](docs/chatbot-demo.gif)
+
+*Demo: a sample text file is uploaded, one question is asked, and the answer comes from that file.*
+
 ## Features
 
 The chatbot covers the following:
